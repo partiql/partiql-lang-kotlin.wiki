@@ -34,14 +34,14 @@ To execute a single query, run:
 
 where `query.partiql` contains the PartiQL query to execute.
 
-Alternatively, you may pipe input into the native command:
+Alternatively, you may pipe a query into the native command:
 
 ```shell
 # Via `echo`
 echo "SELECT * FROM [0, 1, 2]" | ./partiql-app/partiql-cli/build/install/partiql-cli/bin/partiql
 
 # Via `cat`
-echo ~/Desktop/query.partiql | ./partiql-app/partiql-cli/build/install/partiql-cli/bin/partiql
+cat ~/Desktop/query.partiql | ./partiql-app/partiql-cli/build/install/partiql-cli/bin/partiql
 ```
 
 ## Interactive (Shell)
